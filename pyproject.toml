@@ -1,0 +1,18 @@
+[project]
+name = "ra4-colorchecker"
+version = "1.0.0"
+description = "Interactive spectral simulation of colour photographic paper (RA4 process)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.24",
+    "matplotlib>=3.6",
+]
+
+[project.scripts]
+colorchecker = "colorchecker:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.backends.legacy:build"
